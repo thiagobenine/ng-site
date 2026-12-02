@@ -274,7 +274,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 
 /* depoimentos: livro de hóspedes */
 .livro{text-align:center}
-.livro .apoio{font-size:1.0625rem;margin:1rem auto 0;max-width:44ch}
+.livro .apoio{font-size:1.0625rem;margin:1rem auto 0;max-width:44ch;text-wrap:balance}
 .paginas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem;max-width:68rem;margin:3.5rem auto 0}
 .pagina{background:var(--papel);color:var(--tinta);border-radius:18px;box-shadow:var(--sombra);padding:2.6rem 2.4rem 2.2rem;text-align:left;display:grid;align-content:space-between;gap:2rem;--foco:var(--marinho)}
 .pagina:nth-child(odd){transform:rotate(-.8deg)}
